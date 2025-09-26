@@ -16,6 +16,7 @@
    #define SCREEN_HEIGHT            320
    #define HARDWARE_ACCELERATION    0
    #define FULLSCREEN               1
+   #define VULKAN_FALLBACK          0
    #define FONT_NAME                "NotoSans-Regular.ttf"
    #define FONT_NAME_MONO           "NotoSansMono-Regular.ttf"
    #define FONT_SIZE                14
@@ -32,6 +33,7 @@
    #define SCREEN_HEIGHT            1152
    #define HARDWARE_ACCELERATION    0
    #define FULLSCREEN               1
+   #define VULKAN_FALLBACK          0
    #define FONT_NAME                "NotoSans-Regular.ttf"
    #define FONT_NAME_MONO           "NotoSansMono-Regular.ttf"
    #define FONT_SIZE                48
@@ -48,6 +50,7 @@
    #define SCREEN_HEIGHT            480
    #define HARDWARE_ACCELERATION    0
    #define FULLSCREEN               1
+   #define VULKAN_FALLBACK          0
    #define FONT_NAME                "NotoSans-Regular.ttf"
    #define FONT_NAME_MONO           "NotoSansMono-Regular.ttf"
    #define FONT_SIZE                20
@@ -64,6 +67,7 @@
    #define SCREEN_HEIGHT            480
    #define HARDWARE_ACCELERATION    0
    #define FULLSCREEN               1
+   #define VULKAN_FALLBACK          0
    #define FONT_NAME                "NotoSans-Regular.ttf"
    #define FONT_NAME_MONO           "NotoSansMono-Regular.ttf"
    #define FONT_SIZE                20
@@ -80,6 +84,7 @@
    #define SCREEN_HEIGHT            720
    #define HARDWARE_ACCELERATION    0
    #define FULLSCREEN               1
+   #define VULKAN_FALLBACK          0
    #define FONT_NAME                "NotoSans-Regular.ttf"
    #define FONT_NAME_MONO           "NotoSansMono-Regular.ttf"
    #define FONT_SIZE                48
@@ -96,6 +101,7 @@
    #define SCREEN_HEIGHT            720
    #define HARDWARE_ACCELERATION    0
    #define FULLSCREEN               1
+   #define VULKAN_FALLBACK          0
    #define FONT_NAME                "NotoSans-Regular.ttf"
    #define FONT_NAME_MONO           "NotoSansMono-Regular.ttf"
    #define FONT_SIZE                48
@@ -112,6 +118,7 @@
    #define SCREEN_HEIGHT            720
    #define HARDWARE_ACCELERATION    0
    #define FULLSCREEN               1
+   #define VULKAN_FALLBACK          0
    #define FONT_NAME                "NotoSans-Regular.ttf"
    #define FONT_NAME_MONO           "NotoSansMono-Regular.ttf"
    #define FONT_SIZE                48
@@ -128,6 +135,7 @@
    #define SCREEN_HEIGHT            720
    #define HARDWARE_ACCELERATION    0
    #define FULLSCREEN               1
+   #define VULKAN_FALLBACK          0
    #define FONT_NAME                "NotoSans-Regular.ttf"
    #define FONT_NAME_MONO           "NotoSansMono-Regular.ttf"
    #define FONT_SIZE                48
@@ -144,6 +152,7 @@
    #define SCREEN_HEIGHT            720
    #define HARDWARE_ACCELERATION    0
    #define FULLSCREEN               1
+   #define VULKAN_FALLBACK          0
    #define FONT_NAME                "NotoSans-Regular.ttf"
    #define FONT_NAME_MONO           "NotoSansMono-Regular.ttf"
    #define FONT_SIZE                48
@@ -160,6 +169,7 @@
    #define SCREEN_HEIGHT            480
    #define HARDWARE_ACCELERATION    0
    #define FULLSCREEN               1
+   #define VULKAN_FALLBACK          1
    #define FONT_NAME                "NotoSans-Regular.ttf"
    #define FONT_NAME_MONO           "NotoSansMono-Regular.ttf"
    #define FONT_SIZE                20
@@ -176,6 +186,7 @@
    #define SCREEN_HEIGHT            480
    #define HARDWARE_ACCELERATION    1
    #define FULLSCREEN               0
+   #define VULKAN_FALLBACK          0
    #define FONT_NAME                "NotoSans-Regular.ttf"
    #define FONT_NAME_MONO           "NotoSansMono-Regular.ttf"
    #define FONT_SIZE                20

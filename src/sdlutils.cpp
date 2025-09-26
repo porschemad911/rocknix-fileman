@@ -57,7 +57,16 @@ bool SDLUtils::init()
 
    // Create window
    #if FULLSCREEN == 1
+      // Try with OpenGL
       g_window = SDL_CreateWindow(APP_NAME, SDL_WINDOWPOS_UNDEFINED, SDL_WINDOWPOS_UNDEFINED, width, height, SDL_WINDOW_OPENGL | SDL_WINDOW_FULLSCREEN);
+
+      // Vulkan fallback if enabled
+      #if VULKAN_FALLBACK == 1
+         if (g_window == NULL)
+         {
+            g_window = SDL_CreateWindow(APP_NAME, SDL_WINDOWPOS_UNDEFINED, SDL_WINDOWPOS_UNDEFINED, width, height, SDL_WINDOW_VULKAN | SDL_WINDOW_FULLSCREEN);
+         }
+      #endif
    #else
       g_window = SDL_CreateWindow(APP_NAME, SDL_WINDOWPOS_UNDEFINED, SDL_WINDOWPOS_UNDEFINED, width, height, SDL_WINDOW_SHOWN);
    #endif
